@@ -1,4 +1,4 @@
-# 🥗 DietAI - Personalized Diet Generator
+# 🥗 DAIET - Personalized Diet Generator
 
 A modern web application developed with Next.js that generates personalized diets using Google Gemini Artificial Intelligence.
 
