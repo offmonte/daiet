@@ -33,7 +33,7 @@ export async function POST(request: NextRequest) {
     Return only the diet formatted clearly and organized.`
 
     // Call the Gemini API
-    const model = genAI.getGenerativeModel({ model: 'gemini-1.5-flash' })
+    const model = genAI.getGenerativeModel({ model: 'gemini-2.5-flash' })
     const result = await model.generateContent(prompt)
     const response = await result.response
     const diet = response.text()
